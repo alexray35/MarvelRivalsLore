@@ -913,6 +913,43 @@ const MapInfoRegularOrdered: MapInfo[] = [
     ],
     images: [],
   },
+  {
+    linkID: "",
+    group: "",
+    name: "Incursion Point",
+    domNames: [],
+    galleryImage: "img_mapselect_Incursionpoint.png",
+    backgroundImage: "img_map_incursionpoint.png",
+    domImages: [],
+    loadingTips: [
+      "MarvelIPWholeProcessTable_1446_LoadingVideoSubtitles_#0_Text",
+      "MarvelIPWholeProcessTable_1446_LoadingVideoSubtitles_#1_Text",
+      "MarvelIPWholeProcessTable_1446_LoadingVideoSubtitles_#2_Text",
+    ],
+    videos: [
+      {
+        title: "Map Reveal",
+        video: "https://www.youtube.com/watch?v=0oOipRDIynI",
+        loreTitle: "",
+      },
+      {
+        title: "Loading Screen",
+        video: "https://www.youtube.com/watch?v=bsO68MKbzN8",
+        loreTitle: "UIGalleryFootageTable_5025_LoadingVideos_#0_VideoName",
+      },
+      {
+        title: "Outro - Defence",
+        video: "https://www.youtube.com/watch?v=MOFJEVmCM9s",
+        loreTitle: "UIGalleryFootageTable_5025_ExitVideos_#1_VideoName",
+      },
+      {
+        title: "Outro - Attack",
+        video: "https://www.youtube.com/watch?v=Mu9k0FS81YQ",
+        loreTitle: "UIGalleryFootageTable_5025_ExitVideos_#0_VideoName",
+      },
+    ],
+    images: [],
+  },
 ];
 
 const MapInfoArcadeOrdered: MapInfo[] = [

@@ -1124,6 +1124,14 @@ const SeasonInfoList: SeasonInfo[] = [
         title: "Lore 3",
         path: "S11 Lore 3.jpg",
       },
+      {
+        title: "Time Square screens",
+        path: "S11 Timesquare Teasers.png",
+      },
+      {
+        title: "Time Square screens",
+        path: "S11 Timesquare Teasers 2.png",
+      },
     ],
   },
 ];
@@ -1444,6 +1452,27 @@ const SeasonSpecialsInfoList: SeasonInfo[] = [
           {
             id: "01020020",
             image: "img_gallery_card_26halloween2.png",
+            altName: "",
+          },
+        ],
+      },
+    ],
+    video: [],
+    image: [],
+  },
+  {
+    id: "-13",
+    name: "Rivals' Day 2026",
+    altName: "",
+    year: "2026",
+    gallerycard: [
+      {
+        cover: "img_gallery_magazine_tercentenary2.png",
+        title: "Rivals' Day 2026",
+        items: [
+          {
+            id: "01020022",
+            image: "img_gallery_card_tercentenary2.png",
             altName: "",
           },
         ],

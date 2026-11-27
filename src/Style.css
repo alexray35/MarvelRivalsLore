@@ -529,6 +529,10 @@ input:checked + .toggle-slider:before {
   background-image: url("/textures/gallerycards/img_gallery_card_26halloween.png");
   bottom: -40%;
 }
+.gallery-group.group--13-0::before {
+  background-image: url("/textures/gallerycards/img_gallery_card_tercentenary2.png");
+  bottom: 0%;
+}
 
 .gallery-cover,
 .magazine-grid {

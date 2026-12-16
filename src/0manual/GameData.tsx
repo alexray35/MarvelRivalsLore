@@ -133,7 +133,7 @@ export const gameDataSources: GameDataSources = {
     displayName: "Season 11",
   },
   season11_5: {
-    data: gameSeason11Data,
+    data: gameSeason11_5Data,
     displayName: "Season 11.5",
   },
   limbo: {

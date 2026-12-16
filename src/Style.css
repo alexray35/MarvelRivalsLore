@@ -533,6 +533,10 @@ input:checked + .toggle-slider:before {
   background-image: url("/textures/gallerycards/img_gallery_card_tercentenary2.png");
   bottom: 0%;
 }
+.gallery-group.group--14-0::before {
+  background-image: url("/textures/gallerycards/img_gallery_card_26winter.png");
+  bottom: -180%;
+}
 
 .gallery-cover,
 .magazine-grid {
@@ -832,6 +836,7 @@ nav a.active {
 }
 
 .story-content {
+  width: 1125px;
   font-size: 25px;
   grid-column: 1;
   position: relative;

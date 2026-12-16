@@ -1,5 +1,5 @@
 // GameData.tsx
-import gameData from "../gamedata/Game 2026 11 26.json";
+import gameData from "../gamedata/Game 2026 12 11.json";
 import gameBetaData from "../gamedata/Game 2024 08 05 BETA.json";
 import gameSeason0Data from "../gamedata/Game 2024 12 04.json";
 import gameSeason2Data from "../gamedata/Game 2025 04 11 2.json";
@@ -22,6 +22,7 @@ import gameSeason9_5Data from "../gamedata/Game 2026 08 07.json";
 import gameSeason10Data from "../gamedata/Game 2026 09 11.json";
 import gameSeason10_5Data from "../gamedata/Game 2026 10 09.json";
 import gameSeason11Data from "../gamedata/Game 2026 11 13.json";
+import gameSeason11_5Data from "../gamedata/Game 2026 12 11.json";
 import limboData from "../gamedata/Game Limbo.json";
 
 export interface GameData {
@@ -130,6 +131,10 @@ export const gameDataSources: GameDataSources = {
   season11: {
     data: gameSeason11Data,
     displayName: "Season 11",
+  },
+  season11_5: {
+    data: gameSeason11Data,
+    displayName: "Season 11.5",
   },
   limbo: {
     data: limboData,

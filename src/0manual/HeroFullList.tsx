@@ -980,8 +980,8 @@ const HeroFullInfoList: HeroFullInfo[] = [
       },
       {
         title: "UIHeroStoryTable_10400_Story_#1_Title",
-        content: "",
-        season: "",
+        content: "UIHeroStoryTable_10400_Story_#1_Content",
+        season: "11",
         image: "",
       },
       {
@@ -1439,8 +1439,8 @@ const HeroFullInfoList: HeroFullInfo[] = [
       },
       {
         title: "UIHeroStoryTable_10530_Story_#1_Title",
-        content: "",
-        season: "",
+        content: "UIHeroStoryTable_10530_Story_#1_Content",
+        season: "11",
         image: "",
       },
       {
@@ -1968,6 +1968,41 @@ const HeroFullInfoList: HeroFullInfo[] = [
       },
       {
         title: "UIHeroStoryTable_10680_Story_#2_Title",
+        content: "",
+        season: "",
+        image: "",
+      },
+    ],
+    linkID: "",
+  },
+  {
+    // Dracula
+    id: "1071",
+    displayName: "Dracula",
+    heroName: "UIHeroTable_10710_HeroBasic_TName",
+    realName: "UIHeroTable_10710_HeroBasic_RealName",
+    portrait: "",
+    render: "",
+    logo: "",
+    color: "f37381",
+    description: "UIHeroTable_10710_HeroBasic_Desc",
+    biography: "UIHeroStoryTable_10710_Biography",
+    season: "",
+    story: [
+      {
+        title: "UIHeroStoryTable_10710_Story_#0_Title",
+        content: "UIHeroStoryTable_10710_Story_#0_Content",
+        season: "11",
+        image: "",
+      },
+      {
+        title: "UIHeroStoryTable_10710_Story_#1_Title_v2",
+        content: "",
+        season: "",
+        image: "",
+      },
+      {
+        title: "UIHeroStoryTable_10710_Story_#2_Title_v2",
         content: "",
         season: "",
         image: "",

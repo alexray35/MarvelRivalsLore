@@ -1086,6 +1086,21 @@ const SeasonInfoList: SeasonInfo[] = [
             image: "img_gallerys11_card_horizontal_03.png",
             altName: "",
           },
+          {
+            id: "01010090",
+            image: "img_gallerys11_card_horizontal_04.png",
+            altName: "",
+          },
+          {
+            id: "01010091",
+            image: "img_gallerys11_card_horizontal_05.png",
+            altName: "",
+          },
+          {
+            id: "01010092",
+            image: "img_gallerys11_card_horizontal_06.png",
+            altName: "",
+          },
         ],
       },
     ],
@@ -1473,6 +1488,27 @@ const SeasonSpecialsInfoList: SeasonInfo[] = [
           {
             id: "01020022",
             image: "img_gallery_card_tercentenary2.png",
+            altName: "",
+          },
+        ],
+      },
+    ],
+    video: [],
+    image: [],
+  },
+  {
+    id: "-14",
+    name: "Winter Special 2026",
+    altName: "",
+    year: "2026",
+    gallerycard: [
+      {
+        cover: "img_gallery_magazine_26winter.png",
+        title: "Winter Special 2026",
+        items: [
+          {
+            id: "01020023",
+            image: "img_gallery_card_26winter.png",
             altName: "",
           },
         ],

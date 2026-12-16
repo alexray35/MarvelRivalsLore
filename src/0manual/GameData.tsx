@@ -145,6 +145,7 @@ export const gameDataSources: GameDataSources = {
 // Define the desired order for the tabs (newest to oldest)
 export const TAB_ORDER = [
   "default",
+  "season11_5",
   "season11",
   "season10_5",
   "season10",
